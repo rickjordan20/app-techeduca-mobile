@@ -1,50 +1,41 @@
-# Welcome to your Expo app 👋
+# TechEduca Mobile
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo mobile da plataforma educacional **TechEduca**, desenvolvido com estudantes do curso Técnico em Desenvolvimento de Sistemas como extensão mobile do projeto web trabalhado em sala.
 
-## Get started
+## Contexto
 
-1. Install dependencies
+Depois de construírem a TechEduca para a web, os estudantes foram desafiados a levar a mesma ideia para o celular. Este repositório reúne essa experiência: um app em React Native com Expo, conectado a um servidor Node.js/Express com banco MySQL, mostrando como front-end mobile, API e banco de dados se integram.
 
-   ```bash
-   npm install
-   ```
+## Objetivo
 
-2. Start the app
+- Aplicar na prática desenvolvimento mobile com React Native e Expo.
+- Reaproveitar conceitos do projeto web (autenticação, dados, telas) em uma interface de aplicativo.
+- Servir de base para a geração do APK trabalhada no material `APK-Lab`.
 
-   ```bash
-   npx expo start
-   ```
+## O que contém
 
-In the output, you'll find options to open the app in a
+- `app/` — telas e navegação do aplicativo (Expo Router).
+- `components/`, `hooks/` e `constants/` — componentes e utilidades reutilizáveis.
+- `assets/` — imagens e ícones do app.
+- `server.js` e `db.js` — servidor Express e acesso ao banco MySQL usados pelo aplicativo.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Tecnologias
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+React Native, Expo, Expo Router, TypeScript, Node.js, Express, MySQL (`mysql2`), `bcryptjs` e `express-session`.
 
-## Get a fresh project
-
-When you're ready, run:
+## Como executar
 
 ```bash
-npm run reset-project
+npm install
+npm start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Use o aplicativo Expo Go no celular ou um emulador Android/iOS para abrir o projeto. O servidor pode ser iniciado separadamente com `node server.js`, com o banco configurado em `.env` local.
 
-## Learn more
+## Status
 
-To learn more about developing your project with Expo, look at the following resources:
+Projeto didático concluído (maio a agosto de 2026), mantido como referência de desenvolvimento mobile com turma.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Autor
 
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Rickson Jordan — Instrutor de TI e Desenvolvedor de Sistemas, Brasília/DF.
